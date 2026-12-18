@@ -14,5 +14,4 @@ test("Verify Login with Valid Credentials", async ({page}) => {
    
     //Verify Products heading
     await expect(page.getByText("Products")).toHaveText("Products");
-
 });
